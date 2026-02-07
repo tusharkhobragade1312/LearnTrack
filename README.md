@@ -135,6 +135,7 @@ The application runs as a menu-driven console program and allows interaction thr
 - Console-based UI
 
 ---
+<!-- PR submission marker -->
 
 ## Author
 
